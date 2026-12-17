@@ -1,5 +1,4 @@
 # Hi there, I'm Matvey <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/>
-## [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%c8a2c8&lines=limping23)](https://git.io/typing-svg)
 ## HSE Student (FCS AMI 29`) 
 ### My skills:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
